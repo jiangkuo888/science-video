@@ -1,0 +1,13 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Speech,Microsoft YaHei,53,&H00FFFFFF,&H00FFFFFF,&H00151515,&H65000000,-1,0,0,0,100,100,0,0,1,4,1,2,95,105,450,1
+Style: Answer,Microsoft YaHei,103,&H00FFFFFF,&H00FFFFFF,&H00161616,&H65000000,-1,0,0,0,100,100,1,0,1,6,3,8,60,60,310,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text

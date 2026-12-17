@@ -1,0 +1,15 @@
+pair,variant,second,remaining
+demo,A,0,1000
+demo,A,4,800
+demo,A,5,780
+demo,A,7,760
+demo,A,9,730
+demo,A,12,690
+demo,A,15,620
+demo,B,0,1000
+demo,B,4,800
+demo,B,5,780
+demo,B,7,700
+demo,B,9,670
+demo,B,12,590
+demo,B,15,540

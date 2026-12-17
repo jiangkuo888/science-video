@@ -1,0 +1,7 @@
+{
+  "script":{"model":"seed-2.0-pro"},
+  "image":{"model":"z-image","parameters":{"aspect_ratio":"9:16"}},
+  "video":{"model":"seedance-2.0-fast","parameters":{"resolution":"720p","aspectRatio":"9:16"}},
+  "voice":{"model":"seed-audio-1.5","parameters":{}},
+  "music":{"model":"suno-v5_5","capability":"music_generation"}
+}

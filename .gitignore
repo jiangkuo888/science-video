@@ -1,0 +1,14 @@
+.hypit/
+.venv/
+__pycache__/
+*.py[cod]
+.env*
+*.mp4
+*.wav
+*.mp3
+*.har
+.playwright*/
+node_modules/
+*storageState*
+*cookie*
+*receipt*
